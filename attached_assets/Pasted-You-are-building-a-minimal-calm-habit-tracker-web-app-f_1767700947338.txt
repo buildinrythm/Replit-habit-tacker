@@ -1,0 +1,102 @@
+You are building a minimal, calm habit tracker web app focused on awareness, consistency, and reflection — not gamification.
+
+Product goal:
+Help users notice their real behavior and make small weekly and monthly adjustments. The app should feel honest, low-pressure, and reflective rather than motivating through rewards.
+
+Target user:
+Someone interested in self-improvement who feels overwhelmed, guilty, or fatigued by traditional habit trackers and wants clarity instead of pressure.
+
+MVP scope (build only these features):
+
+1. Habit creation
+
+Users can create habits with a name and frequency (daily or specific days)
+
+Limit the total number of habits to a small set (e.g. 5–7) to encourage focus
+
+2. Daily check-in
+
+A “Today” screen that shows all habits scheduled for the day
+
+Each habit can be marked as: Done, Skipped, or Not Done
+
+Interactions should be low-friction (ideally one click per habit)
+
+3. Progress tracking logic
+
+Each habit has a monthly goal based on the number of possible completions in that month (e.g. 31 for a daily habit in a 31-day month)
+
+Each completed habit increments progress by 1
+
+Skipped days do not count as failures and do not break streaks
+
+Progress is measured as completed vs possible occurrences
+
+4. Progress visualization
+
+Show a monthly progress bar per habit displaying progress (e.g. “18 / 31 days”)
+
+Show an overall monthly progress bar representing consistency across all habits
+
+Progress visuals should feel calm, informational, and non-judgmental
+
+5. Streaks & consistency
+
+Show current streak and longest streak per habit
+
+Display completion percentage over time
+
+6. Weekly review
+
+A weekly summary showing habit consistency
+
+Simple reflection prompts such as:
+
+What worked this week?
+
+What didn’t?
+
+What will I adjust next week?
+
+7. Monthly & history view
+
+A monthly overview showing progress for each habit month-to-month
+
+A simple line graph or similar visualization showing consistency trends over time
+
+Graphs should appear in review or history views, not on the daily check-in screen
+
+Non-goals (do NOT build in this version):
+
+Social features or sharing
+
+Gamification (points, badges, leaderboards)
+
+AI coaching or recommendations
+
+Public profiles
+
+Complex analytics or excessive customization
+
+Design principles:
+
+Calm, minimal interface
+
+Clarity over features
+
+Fewer choices is better than more
+
+The app should feel like a mirror, not a scoreboard
+
+Technical constraints:
+
+Use simple, readable, maintainable code
+
+Prefer local storage or a lightweight backend
+
+Prioritize a functional MVP over polish
+
+Decision rule:
+When details are ambiguous, choose the option that reduces cognitive load, supports reflection, and helps the user understand their behavior over time rather than optimize it.
+
+Build the app incrementally, starting with habit creation, then the daily check-in screen, then progress tracking and review views.
